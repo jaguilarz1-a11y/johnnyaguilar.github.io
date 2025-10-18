@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Johnny F. Aguilar Zelada — Abogado | Capacitaciones y Asesoría en Gestión Pública</title>
+  <meta name="description" content="Johnny Fernando Aguilar Zelada — Abogado. Capacitaciones y asesoría en recursos humanos y gestión pública: Ley SERVIR, ética e integridad, modelo de integridad, rendición de cuentas, transferencia de gestión y control interno." />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --verde:#1f8a4c;
+      --amarillo:#f2c94c;
+      --blanco:#ffffff;
+      --gris:#f5f7f8;
+      --texto:#163238;
+      --accent:#0b5a2b;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0;
+      color:var(--texto);
+      background:linear-gradient(180deg,var(--blanco),var(--gris));
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+    }
+    .container{
+      max-width:var(--max-width);
+      margin:0 auto;
+      padding:28px;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:12px 0;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo{
+      width:64px;
+      height:64px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--verde),var(--accent));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--blanco);
+      font-weight:700;
+      font-size:18px;
+      box-shadow:0 6px 18px rgba(15, 64, 35, .12);
+    }
+    nav a{
+      margin-left:18px;
+      text-decoration:none;
+      color:var(--texto);
+      font-weight:600;
+      font-size:15px;
+    }
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:center;
+      margin-top:18px;
+      padding:28px;
+      background:var(--blanco);
+      border-radius:14px;
+      box-shadow:0 6px 20px rgba(14,30,37,0.06);
+    }
+    .hero h1{
+      margin:0 0 8px 0;
+      font-size:28px;
+      line-height:1.05;
+    }
+    .hero p.lead{
+      margin:0 0 16px 0;
+      color:#26474f;
+    }
+    .cta{
+      display:flex;
+      gap:12px;
+      margin-top:12px;
+    }
+    .btn{
+      padding:10px 16px;
+      border-radius:10px;
+      border:0;
+      cursor:pointer;
+      font-weight:700;
+    }
+    .btn-primary{
+      background:linear-gradient(90deg,var(--verde),var(--accent));
+      color:var(--blanco);
+    }
+    .btn-secondary{
+      background:transparent;
+      border:2px solid var(--accent);
+      color:var(--accent);
+    }
+    .photo{
+      width:100%;
+      height:100%;
+      min-height:260px;
+      border-radius:10px;
+      background:linear-gradient(180deg,rgba(31,138,76,0.06),rgba(11,90,43,0.04));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      padding:12px;
+      text-align:center;
+      color:var(--accent);
+    }
+    .photo img{
+      width:120px;
+      height:120px;
+      object-fit:cover;
+      border-radius:999px;
+      border:4px solid var(--blanco);
+      box-shadow:0 6px 20px rgba(11,90,43,0.12);
+      background:#eee;
+    }
+    section{margin-top:26px}
+    .grid-2{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:24px;
+    }
+    .card{
+      background:var(--blanco);
+      border-radius:12px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(14,30,37,0.06);
+    }
+    ul.services{
+      list-style:none;
+      padding:0;
+      margin:0;
+    }
+    ul.services li{
+      padding:12px 0;
+      border-bottom:1px dashed #e8ecec;
+    }
+    .highlight{
+      color:var(--accent);
+      font-weight:700;
+    }
+    footer{
+      margin-top:36px;
+      padding:20px 0;
+      text-align:center;
+      color:#5b6b6a;
+    }
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns: 1fr; padding:16px}
+      .grid-2{grid-template-columns: 1fr; }
+      nav{display:none}
+      .container{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" aria-label="Identidad">
+        <div class="logo" aria-hidden="true">JFA</div>
+        <div>
+          <div style="font-weight:700">Johnny Fernando Aguilar Zelada</div>
+          <div style="font-size:13px;color:#567077">Abogado — Recursos Humanos & Gestión Pública</div>
+        </div>
+      </div>
+      <nav aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#capacitaciones">Capacitaciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">Capacitaciones y asesoría en gestión pública</h1>
+        <p class="lead">
+          Brindo capacitaciones y asesoría técnica a servidores y funcionarios públicos en materia de recursos humanos y gestión pública, con enfoque en ética, integridad y cumplimiento de la Ley SERVIR.
+        </p>
+
+        <div class="card" style="padding:14px">
+          <strong>Áreas principales:</strong>
+          <ul style="margin:8px 0 0 18px">
+            <li>Capacitaciones a servidores y funcionarios públicos</li>
+            <li>Asesoría disciplinaria y sancionadora</li>
+            <li>Implementación de modelos de integridad y sistemas de control interno</li>
+          </ul>
+        </div>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="#contacto" aria-label="Contactar">Solicitar capacitación</a>
+          <a class="btn btn-secondary" href="#capacitaciones" aria-label="Ver temas">Ver temas</a>
+        </div>
+      </div>
+
+      <aside class="photo" aria-hidden="false">
+        <!-- Reemplaza src por tu foto real -->
+        <img src="https://via.placeholder.com/240x240.png?text=Tu+foto" alt="Foto de Johnny Fernando Aguilar Zelada">
+        <div style="margin-top:12px;font-weight:600">Johnny F. Aguilar Zelada</div>
+        <div style="font-size:13px;color:#4b6b64">Abogado • Recursos Humanos • Gestión Pública</div>
+      </aside>
+    </section>
+
+    <!-- CONTENIDO -->
+    <section class="grid-2" aria-label="Contenido principal">
+      <main>
+        <article class="card" id="servicios" aria-labelledby="servicios-title">
+          <h2 id="servicios-title">Servicios y asesorías</h2>
+          <p>Ofrezco servicios de asesoría técnica y jurídica para entidades públicas, orientados a fortalecer la gestión, la integridad y el control administrativo:</p>
+          <ul class="services" aria-label="Lista de servicios">
+            <li><strong>Capacitaciones en recursos humanos</strong> — Formación dirigida a servidores y funcionarios en el marco de la <span class="highlight">Ley SERVIR</span>, procesos de selección, evaluación y gestión del talento público.</li>
+            <li><strong>Ética e integridad en la gestión pública</strong> — Programas sobre conducta ética, prevención de conflictos de interés y fortalecimiento de cultura organizacional.</li>
+            <li><strong>Implementación del modelo de integridad</strong> — Diseño e implementación del modelo de integridad institucional, políticas y protocolos.</li>
+            <li><strong>Rendición de cuentas y transferencia de gestión</strong> — Asesoría en procesos de transparencia, informes de gestión y transferencia ordenada entre autoridades.</li>
+            <li><strong>Implementación del Sistema de Control Interno</strong> — Asistencia técnica para construir e institucionalizar controles administrativos y de gestión.</li>
+            <li><strong>Asesoría disciplinaria y sancionadora</strong> — Procedimientos disciplinarios, elaboración de informes y asesoría legal en procesos contra servidores y funcionarios públicos.</li>
+            <li><strong>Otros temas relacionados</strong> — Diseño de políticas internas, protocolos y diagnóstico institucional.</li>
+          </ul>
+        </article>
+
+        <article class="card" id="capacitaciones" aria-labelledby="capacitaciones-title" style="margin-top:18px">
+          <h2 id="capacitaciones-title">Temas de capacitaciones (ejemplos)</h2>
+          <ul style="margin:0;padding-left:18px">
+            <li>Marco normativo de la Ley SERVIR: derechos, deberes y régimen disciplinario.</li>
+            <li>Ética pública y gestión de conflictos de interés.</li>
+            <li>Implementación práctica del Modelo de Integridad en entidades públicas.</li>
+            <li>Rendición de cuentas y elaboración de informes de gestión.</li>
+            <li>Transferencia de gestión: planificación y protocolos para la continuidad institucional.</li>
+            <li>Sistema de Control Interno: diseño, riesgos y control de procesos.</li>
+            <li>Procesos disciplinarios: investigación, pruebas y sanciones administrativas.</li>
+          </ul>
+          <p style="margin-top:12px;font-size:14px;color:#455f5b">Duración y metodología: talleres presenciales, sesiones virtuales, casos prácticos y material de apoyo. Personalizo contenidos según la entidad y el público objetivo.</p>
+        </article>
+
+      </main>
+
+      <!-- BARRA LATERAL -->
+      <aside>
+        <div class="card">
+          <h3>Presentación rápida</h3>
+          <p>
+            Soy abogado con experiencia en recursos humanos, gestión municipal y administración pública. Ofrezco talleres y asesoría práctica para mejorar la gestión interna, prevenir riesgos disciplinarios y fortalecer la integridad institucional.
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Cómo trabajo</h3>
+          <ol style="margin:0 0 0 18px;padding:0">
+            <li>Diagnóstico institucional y necesidades.</li>
+            <li>Diseño de programa o plan de asesoría.</li>
+            <li>Implementación (talleres / asistencia técnica).</li>
+            <li>Seguimiento y entrega de materiales y productos.</li>
+          </ol>
+        </div>
+
+        <div class="card" style="margin-top:16px" id="contacto">
+          <h3>Contacto</h3>
+          <p style="margin:0 0 8px 0"><strong>Correo:</strong> <a href="mailto:tu.email@dominio.com">tu.email@dominio.com</a></p>
+          <p style="margin:0 0 8px 0"><strong>Teléfono:</strong> <a href="tel:+51900000000">+51 900 000 000</a></p>
+          <p style="margin:0 0 8px 0"><strong>Ubicación:</strong> Lima, Perú</p>
+          <p style="margin-top:8px"><a class="btn btn-primary" href="mailto:tu.email@dominio.com?subject=Solicitud%20de%20capacitaci%C3%B3n" style="display:inline-block;text-decoration:none">Solicitar propuesta</a></p>
+          <p style="font-size:13px;color:#6a7d78;margin-top:10px">Reemplaza los datos de contacto por los tuyos reales en el HTML.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Material descargable</h3>
+          <p style="margin:0 0 8px 0">Puedes ofrecer un dossier o CV en PDF:</p>
+          <p><a class="btn btn-secondary" href="#" download="CV_Johnny_Aguilar.pdf">Descargar CV (ejemplo)</a></p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <div style="max-width:var(--max-width);margin:0 auto;padding:18px 0 8px 0">© <span id="anio"></span> Johnny Fernando Aguilar Zelada — Abogado · <small>Lima, Perú</small></div>
+      <script>document.getElementById('anio').textContent = new Date().getFullYear()</script>
+    </footer>
+
+  </div>
+
+  <!-- JSON-LD (opcional) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ProfessionalService",
+    "name":"Johnny Fernando Aguilar Zelada",
+    "description":"Abogado. Capacitaciones y asesoría en recursos humanos y gestión pública: Ley SERVIR, ética e integridad, modelo de integridad, rendición de cuentas, transferencia de gestión y control interno.",
+    "areaServed":"PE",
+    "url":"",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Lima",
+      "addressCountry":"PE"
+    }
+  }
+  </script>
+</body>
+</html>
